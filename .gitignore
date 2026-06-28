@@ -1,0 +1,30 @@
+# ── Python cache ──
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ── Simulation output logs (raw) ──
+# Final logs go in results/logs/ — raw sim output stays local
+sim_output/
+*.bag
+*.log
+
+# ── Large video files (submit via Google Drive / OneDrive link) ──
+*.mp4
+*.avi
+*.mov
+
+# ── Build outputs ──
+build/
+dist/
+*.egg-info/
+
+# ── OS junk ──
+.DS_Store
+Thumbs.db
+
+# ── IDE / editor ──
+.vscode/
+.idea/
+*.swp

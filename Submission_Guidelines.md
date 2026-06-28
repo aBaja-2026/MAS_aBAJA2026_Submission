@@ -185,17 +185,29 @@ All files must follow: **`TeamID_TeamName_[Deliverable]`**
 ### Deadlines
 - **Submission deadline: 24 July 2026, 23:59 IST**
 - Sensor config validation: **at least 2 weeks before** evaluation date
-- Log validator script: released at least 4 weeks before the submission deadline
+- Log validator scripts: released at least 4 weeks before the submission deadline
 - **Do not push to main after the submission deadline**
 
 ---
 
 ## Part F — Log Format
 
-> ⚠️ The Telemetry Log and Events Log are the **primary evaluation inputs**. Missing or non-conforming logs result in a zero score for all automated metrics. Validate locally before submitting:
+> ⚠️ The Telemetry Log and Events Log are the **primary evaluation inputs**. Missing or non-conforming logs result in a zero score for all automated metrics.
+>
+> Validate locally before submitting using one of the following:
+>
+> **Python**
 > ```bash
-> python3 validate_logs.py telemetry_log.csv events_log.json
+> python3 validate_logs.py results/logs/TeamID_TeamName_telemetry_log.csv results/logs/TeamID_TeamName_events_log.json
 > ```
+>
+> **MATLAB**
+> ```matlab
+> validate_logs('results/logs/TeamID_TeamName_telemetry_log.csv', ...
+>               'results/logs/TeamID_TeamName_events_log.json')
+> ```
+>
+> Both scripts are released by the Technical Team at least 4 weeks before the submission deadline. Resolve all schema errors before submitting.
 
 ### F.1 Telemetry Log (`telemetry_log.csv`)
 

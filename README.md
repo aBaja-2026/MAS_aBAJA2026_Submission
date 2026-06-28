@@ -32,10 +32,20 @@
 
 ## Log Validation
 
-Before submitting, validate your logs using the provided script:
+Before submitting, validate your logs using one of the following options:
+
+**Option 1 — Python**
 ```bash
 python3 validate_logs.py results/logs/TeamID_TeamName_telemetry_log.csv results/logs/TeamID_TeamName_events_log.json
 ```
+
+**Option 2 — MATLAB**
+```matlab
+validate_logs('results/logs/TeamID_TeamName_telemetry_log.csv', ...
+              'results/logs/TeamID_TeamName_events_log.json')
+```
+
+> Both scripts are released by the Technical Team at least 4 weeks before the submission deadline. Resolve all schema errors before submitting.
 
 ---
 
